@@ -23,4 +23,4 @@ Every player has a different approach to surviving Erangel or Miramar, which is 
 ## Moving from Initial Testing to Full Access
 
 After trying out the build in your standard matches and seeing how it impacts your performance, you can choose to transition into our paid access options for extended features and priority updates. We designed this trial phase to let you test the stability and usability of the toolkit firsthand before making any financial commitment. When you are ready to unlock the full suite of enhancements permanently, simply check the account upgrade options provided in the main release notes or contact our support team to complete your activation.
-                                                                                  
+                                                                                   
